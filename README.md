@@ -209,6 +209,8 @@ The edge computing simulator models:
 
 ## Citation
 
+The paper is published in *Annals of Operations Research* (2026),
+[doi:10.1007/s10479-026-07462-w](https://doi.org/10.1007/s10479-026-07462-w).
 If you use this code in your research, please cite:
 
 ```bibtex
@@ -217,8 +219,10 @@ If you use this code in your research, please cite:
          Enhanced with Artificial Bee Colony for Edge Computing Task Scheduling},
   author={{\c{S}}ara, Muhammed and {\"O}zdemir, Koray and Eken, S{\"u}leyman 
           and Tuncer, Adem},
-  journal={Annals of Operations Research (under review)},
-  year={2026}
+  journal={Annals of Operations Research},
+  year={2026},
+  publisher={Springer},
+  doi={10.1007/s10479-026-07462-w}
 }
 ```
 
